@@ -33,6 +33,10 @@ I build AI systems that work on real industrial and commercial data: computer vi
 - **ML and engineering:** Python, PyTorch, TensorFlow, scikit-learn, recommender systems, FastAPI, SQL, Docker, Linux, Git
 - **Mechanical and control:** SolidWorks and FEA, MATLAB and Simulink, Arduino, motor position control
 
+## Publication
+
+Gitifar S., Mirjalili A. S., Jamali A., Pirvalizadeh S., Fakhari V. [Experimental evaluation of the open-loop control method for a dual-axis solar tracker](https://doi.org/10.52547/mme.23.2.127). *Modares Mechanical Engineering*, 23(02), 127–138, 2023.
+
 ## Connect
 
 [Website](https://alifarzadjamali.github.io/) · [LinkedIn](https://www.linkedin.com/in/alifarzadjamali/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=xd6LP18AAAAJ) · [ORCID](https://orcid.org/0009-0001-0678-4155) · [Email](mailto:ali292jamali@gmail.com)
