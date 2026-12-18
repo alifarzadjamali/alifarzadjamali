@@ -25,21 +25,13 @@ I build AI systems that work on real industrial and commercial data: computer vi
 - [supplier-catalog-intelligence](https://github.com/alifarzadjamali/supplier-catalog-intelligence): pulls products, prices and delivery terms out of supplier spreadsheets, PDFs and scans into a comparison where every value links back to its source.
 - [practical-vlm-finetuning](https://github.com/alifarzadjamali/practical-vlm-finetuning): step-by-step QLoRA fine-tuning of Qwen2-VL on a custom image domain.
 
-## Technologies
+## Skills
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-</p>
+- **Computer vision:** OpenCV, segmentation (U-Net, SegFormer), object detection (YOLO), OCR (Tesseract), feature matching (ORB), image embeddings (CLIP, DINOv3, SigLIP)
+- **LLMs, RAG and agents:** LangChain, LangGraph, MCP, vector databases (Chroma, FAISS, Qdrant), knowledge graphs, Ollama, Hugging Face, QLoRA fine-tuning
+- **Evaluation and research:** benchmark design, leakage-safe splits, bootstrap intervals and permutation tests, LLM output evaluation
+- **ML and engineering:** Python, PyTorch, TensorFlow, scikit-learn, recommender systems, FastAPI, SQL, Docker, Linux, Git
+- **Mechanical and control:** SolidWorks and FEA, MATLAB and Simulink, Arduino, motor position control
 
 ## Connect
 
