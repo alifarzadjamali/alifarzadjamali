@@ -1,12 +1,8 @@
-# Hi, I'm Ali (Farzad) Jamali
+# Ali (Farzad) Jamali
 
-I'm Ali Jamali, but everyone calls me Farzad.
+**AI & Computer Vision Engineer | Mechanical Engineer | MPhil, University of Salford**
 
-### AI & Computer Vision Engineer | MPhil Researcher, University of Salford
-
-I build practical AI systems across machine learning, computer vision, recommender systems, and LLM-based applications.
-
-I'm an MPhil Researcher in Computer Science & Artificial Intelligence at the University of Salford. My background is in Mechanical Engineering, which still influences how I approach technical problems, especially projects connected to engineering and real-world systems.
+I build AI systems that work on real industrial and commercial data: computer vision for inspection and documents, retrieval and agents over LLMs, and recommenders. My MPhil at the University of Salford was on evidence-grounded multimodal recommendation, and I teach Deep Learning there. Before that I trained as a mechanical engineer and worked on a dual-axis solar tracker, so I still like projects where software meets physical systems.
 
 ## What I Work On
 
